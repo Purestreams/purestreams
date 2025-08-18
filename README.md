@@ -28,7 +28,7 @@ Here are some of my projects that I have worked on, including open source and pe
 |---|---|---|---|
 | Maimai B50 Score Sharing Chart | A chart generator for Maimai score sharing | [GitHub(maimai-JSON-to-Best-50-Share)](https://github.com/Purestreams/maimai-JSON-to-Best-50-Share) | Python |
 | Telegram Bot Miobot | A Telegram bot with multiple functions, including Video download, text image sharing, and genAI chatting | [Github(MioBot-For-Telegram)](https://github.com/Purestreams/MioBot-For-Telegram) | Python |
-| Mio Archive | A personal archive website for self documentation and sharing | [GitHub(Mio-Archive)](https://github.com/Purestreams/Mio-Archive) | Node with TS |
+| Mio Archive | A personal archive website hosting by Cloudflare Page for self documentation and sharing | [GitHub(Mio-Archive)](https://github.com/Purestreams/Mio-Archive) | Node with TS |
 | Azure API converter | A converter for Azure API to OpenAI API, supporting both Azure and OpenAI endpoints | [GitHub(AzureAPI-to-OpenaiAPI)](https://github.com/Purestreams/AzureAPI-to-OpenaiAPI) | Node with JS |
 | House Rental System | A house rental system backend with user management, house management, and rental management | [GitHub(House-Rental-System)](https://github.com/mingo128/COMP3297-UniHaven-Group-E) | Python with Django |
 | to be continued... | ... | ... | ... |
