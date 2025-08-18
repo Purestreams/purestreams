@@ -31,9 +31,7 @@ Here are some of my projects that I have worked on, including open source and pe
 | Mio Archive | A personal archive website for self documentation and sharing | [GitHub(Mio-Archive)](https://github.com/Purestreams/Mio-Archive) | Node with TS |
 | Azure API converter | A converter for Azure API to OpenAI API, supporting both Azure and OpenAI endpoints | [GitHub(AzureAPI-to-OpenaiAPI)](https://github.com/Purestreams/AzureAPI-to-OpenaiAPI) | Node with JS |
 | House Rental System | A house rental system backend with user management, house management, and rental management | [GitHub(House-Rental-System)](https://github.com/mingo128/COMP3297-UniHaven-Group-E) | Python with Django |
-
-...
-
+| to be continued... | ... | ... | ... |
 
 ##  Service Providers
 
