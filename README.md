@@ -23,7 +23,7 @@
 
 ## Projects
 
-Here are some of my projects that I have worked on, including open source and personal projects from new to old.
+Here are recent projects that I have worked on, including open source and personal projects from new to old.
 
 | Project | Description | Link | Language |
 |---|---|---|---|
