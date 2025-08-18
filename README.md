@@ -1,5 +1,6 @@
 # Hi 👋 Mio Amiya here.
 
+* 👨‍💻 Full Stack Developer
 * 🎓 Bachelor of Science from [🏫 HKU](https://www.hku.hk) (2022 - now)
 * ❤️ Love Linux and open source software
 
