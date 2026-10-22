@@ -1,9 +1,15 @@
 # Hi 👋 Mio Amiya here. 
 
 * 👨‍💻 Full Stack Developer
-* 🎓 Bachelor of Science from [🏫 HKU](https://www.hku.hk) (2022 - now)
+* 🎓 Bachelor of Science from [🏫 HKU](https://www.hku.hk) (2022 - 2026)
 * ❤️ Love Linux and open source software
-* 🏠 [Home Page -  https://win7.win](https://win7.win)
+
+
+<p align="left">
+  <a href="https://win7.win"><img src="https://img.shields.io/badge/Website-win7.win-111827?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Personal website" /></a>
+  <a href="https://docs.win7.win"><img src="https://img.shields.io/badge/Notes-docs.win7.win-111827?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Personal notes" /></a>
+  <a href="https://github.com/Purestreams?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories" /></a>
+</p>
 
 ![Skills](https://skillicons.dev/icons?i=azure,cloudflare,github,c,cpp,cs,html,js,ts,css,sass,php,py,go,md,regex,bash,docker,git,mongodb,mysql,redis,linux,nginx,vim,vscode,express,electron,jquery,nodejs,nestjs,react)
 
@@ -23,16 +29,26 @@
 
 ## Projects
 
-Here are recent projects that I have worked on, including open source and personal projects from new to old.
+A selection of projects spanning networking, developer tools, AI, and everyday automation.
 
-| Project | Description | Link |
-|---|---|---|
-| Maimai B50 Score Sharing Chart | A chart generator for Maimai score sharing | [GitHub(maimai-JSON-to-Best-50-Share)](https://github.com/Purestreams/maimai-JSON-to-Best-50-Share) | Python |
-| Telegram Bot Miobot | A Telegram bot with multiple functions, including Video download, text image sharing, and genAI chatting | [Github(MioBot-For-Telegram)](https://github.com/Purestreams/MioBot-For-Telegram) |
-| Mio Archive | A personal archive website hosting by Cloudflare Page for self documentation and sharing | [GitHub(Mio-Archive)](https://github.com/Purestreams/Mio-Archive) |
-| Azure API converter | A converter for Azure API to OpenAI API, supporting both Azure and OpenAI endpoints | [GitHub(AzureAPI-to-OpenaiAPI)](https://github.com/Purestreams/AzureAPI-to-OpenaiAPI) |
-| House Rental System | A house rental system backend with user management, house management, and rental management | [GitHub(House-Rental-System)](https://github.com/mingo128/COMP3297-UniHaven-Group-E) |
-| to be continued... | ... | ... |
+| Project | What it does | Focus |
+| :--- | :--- | :--- |
+| **[XMesh](https://github.com/Purestreams/xmesh)** | Gateway/Agent tunneling and routing that lets machines behind NAT serve as managed network egress nodes. | Networking, Linux, infrastructure |
+| **[MioBot](https://github.com/Purestreams/MioBot-For-Telegram)** | Telegram assistant with media utilities, multimodal conversation, RAG, and layered long-term memory. | Python, LLMs, Telegram |
+| **[PDF2MD Workbench](https://github.com/Purestreams/pdf2md-workbench)** | Desktop batch conversion of PDFs and Office documents into structured Markdown using a Responses API endpoint. | Python, desktop, AI tools |
+| **[MLC Benchmark](https://github.com/Purestreams/linux-mlc-bench)** | Cache and memory bandwidth/latency benchmarking for Linux and Windows, powered by Intel MLC. | Bash, PowerShell, systems |
+| **[maimai Best 50 Chart](https://github.com/Purestreams/maimai-JSON-to-Best-50-Share)** | Creates shareable maimai score charts from Best 50 JSON data. | Python, visualization |
+
+<details>
+<summary><b>More things I've built</b></summary>
+
+- **[Mio Archive](https://github.com/Purestreams/Mio-Archive)** - My personal knowledge base and documentation site ([docs.win7.win](https://docs.win7.win)).
+- **[Mio Gallery](https://github.com/Purestreams/Mio-Gallery)** - Self-hosted photo gallery with WebP/AVIF conversion and an admin interface.
+- **[HKU Dissertation Manager](https://github.com/Purestreams/hkuitcode)** - Demo workflow app for supervising, submitting, and grading dissertation projects.
+- **[Sakura for Codex](https://github.com/Purestreams/codex-sakura-pet)** - A custom animated desktop pet for Codex.
+
+</details>
+
 
 ##  Service Providers
 
