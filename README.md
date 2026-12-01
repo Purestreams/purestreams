@@ -38,6 +38,7 @@ A selection of projects spanning networking, developer tools, AI, and everyday a
 | **[PDF2MD Workbench](https://github.com/Purestreams/pdf2md-workbench)** | Desktop batch conversion of PDFs and Office documents into structured Markdown using a Responses API endpoint. | Python, desktop, AI tools |
 | **[MLC Benchmark](https://github.com/Purestreams/linux-mlc-bench)** | Cache and memory bandwidth/latency benchmarking for Linux and Windows, powered by Intel MLC. | Bash, PowerShell, systems |
 | **[maimai Best 50 Chart](https://github.com/Purestreams/maimai-JSON-to-Best-50-Share)** | Creates shareable maimai score charts from Best 50 JSON data. | Python, visualization |
+| **[ESP32-S3 VMess Transparent Proxy Router](<https://github.com/Purestreams/ESP32-S3-VMESS-Transparent-Proxy-Router?utm_source=chatgpt.com>)** | ESP32-S3-based transparent proxy router firmware with VMess tunneling, Wi-Fi AP+STA, and web management. | C, ESP-IDF, IoT, networking |
 
 <details>
 <summary><b>More things I've built</b></summary>
